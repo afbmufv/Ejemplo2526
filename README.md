@@ -1,0 +1,1 @@
+[![Board Status](https://dev.azure.com/EjemploISW2/4b9ad332-e616-41c2-96f1-8b21619b1206/10ecde5c-ee79-4349-a8ba-865852fe32e6/_apis/work/boardbadge/1807cfb7-53c2-47e9-ab23-4aa3e67a4a5b)](https://dev.azure.com/EjemploISW2/4b9ad332-e616-41c2-96f1-8b21619b1206/_boards/board/t/10ecde5c-ee79-4349-a8ba-865852fe32e6/Microsoft.RequirementCategory)
